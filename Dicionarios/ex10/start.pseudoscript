@@ -1,0 +1,20 @@
+sinonimos = (
+    "feliz" : ["contente", "alegre", "satisfeito"],
+    "triste" : ["abatido", "melancólico", "infeliz"],
+    "rápido" : ["veloz", "ligeiro", "ágil"],
+    "inteligente" : ["esperto", "sábio", "brilhante"],
+    "forte" : ["robusto", "resistente", "poderoso"]
+)
+
+Entrada("Digite uma palavra para ver os sinónimos:", palavra)
+
+se palavra EM sinonimos:
+    imprime("Sinónimos de {palavra}:")
+    lista = sinonimos[palavra]
+    contador = 0
+    enquanto contador < tamanho(lista):
+        imprime("- " + lista[contador])
+        contador = contador + 1
+
+senao:
+    imprime("Palavra não encontrada no dicionário de sinónimos.")

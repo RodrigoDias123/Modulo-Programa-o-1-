@@ -1,0 +1,29 @@
+compras = ()
+total = 0
+
+enquanto verdadeiro:
+    imprime("=== Menu de Compras ===")
+    imprime("1 - Adicionar compra")
+    imprime("2 - Ver total e sair")
+
+    Entrada("Escolha uma opção:", opcao)
+
+    se opcao = 1:
+        Entrada("Digite o nome do produto:", produto)
+        Entrada("Digite o preço do produto:", preco)
+        compras[produto] = preco
+        total = total + preco
+        imprime("Produto {produto} adicionado ao registo")
+
+    senao se opcao = 2:
+        imprime("Resumo das compras:")
+        cada produto EM compras:
+            imprime(produto + " -> " + compras[produto])
+        imprime("Total das compras: " + total)
+        imprime("Encerrando programa...")
+        quebra()
+
+    senao:
+        imprime("Opção inválida! Tente novamente")
+retorne
+

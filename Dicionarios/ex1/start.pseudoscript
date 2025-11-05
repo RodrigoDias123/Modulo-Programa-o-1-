@@ -1,0 +1,47 @@
+funcao Intro():
+    imprime("Bem vindo à sua agenda de contactos 📙")
+
+funcao Menu():
+    imprime("
+        a) Adiciona Novo Contacto
+        l) Listar todos os contactos
+        s) Sair
+    ")
+
+funcao adicionaContacto(BD):
+    entrada("Digite o nome do contacto: ", nome)
+    entrada("Digite o contacto de {nome}: ", contacto)
+    se nome EM BD.chaves():
+        entrada("O nome {nome} já existe. pretende atualizar? (Y/N)", atualizar)
+        se atualizar != "y" ou "Y":
+            retorne 
+    se contacto EM BD.valores():
+        imprime("Erro. Contacto existe em outro nome. Pf verifique novamente.")
+        retorne
+    BD[nome] = contacto 
+
+funcao listarContactos(BD):
+    cada nome,contacto em BD:
+        imprime("
+            {nome} -- {contacto}
+        ")
+
+
+Intro()
+AGENDA = ()
+opcao = null
+enquanto opcao != "s":
+    Menu()
+    entrada("Selecione uma opção: ", opcao)
+    se opcao == "a":
+        adicionaContacto(AGENDA)
+        continua()
+    se opcao == "l":
+        listarContactos(AGENDA)
+        continua()
+    
+    imprime("Oops! opção errada. Tente de novo.")
+imprime(Sair())
+
+
+

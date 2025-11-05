@@ -1,0 +1,47 @@
+stock = () 
+
+enquanto verdadeiro:
+    imprime("=== Menu de Stock ===")
+    imprime("1 - Adicionar produto")
+    imprime("2 - Remover produto")
+    imprime("3 - Ver stock")
+    imprime("4 - Sair")
+
+    Entrada("Escolha uma opção:", opcao)
+
+    se opcao = 1:  
+        Entrada("Digite o nome do produto:", produto)
+        Entrada("Digite a quantidade:", quantidade)
+        se produto EM stock:
+            stock[produto] = stock[produto] + quantidade
+        senao:
+            stock[produto] = quantidade
+        imprime("Produto {produto} atualizado/adicionado ao stock")
+
+    senao se opcao = 2:  
+        Entrada("Digite o nome do produto:", produto)
+        se produto EM stock:
+            Entrada("Digite a quantidade a remover:", quantidade)
+            se quantidade >= stock[produto]:
+                remove(stock, produto)
+                imprime("Produto {produto} removido completamente do stock")
+            senao:
+                stock[produto] = stock[produto] - quantidade
+                imprime("Quantidade do produto {produto} atualizada")
+        senao:
+            imprime("Produto não encontrado no stock")
+
+    senao se opcao = 3:  
+        imprime("Produtos em stock:")
+        se tamanho(stock) = 0:
+            imprime("O stock está vazio.")
+        senao:
+            cada produto EM stock:
+                imprime(" {produto} → {stock[produto]}")
+    
+    senao se opcao = 4: 
+        imprime("Encerrando programa...")
+        quebra()
+
+    senao:
+        imprime("Opção inválida! Tente novamente.")

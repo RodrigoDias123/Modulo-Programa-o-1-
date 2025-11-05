@@ -1,0 +1,31 @@
+pontuacoes = ()  
+continuar = verdadeiro
+
+enquanto continuar:
+    Entrada("Digite o nome do jogador:", nome)
+    Entrada("Digite a pontuação do jogador:", pontos)
+    pontuacoes[nome] = pontos
+
+    Entrada("Deseja inserir outro jogador? (S/N):", resposta)
+    se resposta = "N" ou resposta = "n":
+        continuar = falso
+
+nomes = lista_de_chaves(pontuacoes)
+contador = 0
+
+enquanto contador < tamanho(nomes) - 1:
+    elemento = contador + 1
+    enquanto elemento < tamanho(nomes):
+        se pontuacoes[nomes[elemento]] > pontuacoes[nomes[contador]]:
+            temp = nomes[contador]
+            nomes[contador] = nomes[elemento]
+            nomes[elemento] = temp
+    elemento = elemento + 1
+contador = contador + 1
+
+imprime("Ranking dos Jogadores:")
+pos = 0
+enquanto pos < tamanho(nomes):
+    jogador = nomes[pos]
+    imprime("{pos + 1} º - {jogador } -> {pontuacoes[jogador] } pontos")
+    pos = pos + 1

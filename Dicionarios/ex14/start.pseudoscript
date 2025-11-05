@@ -1,0 +1,44 @@
+livros = (
+    "1984" : {"autor": "George Orwell", "disponivel": verdadeiro},
+    "O princepezinho" : {"autor": "Antoine de Saint-Exupéry", "disponivel": verdadeiro},
+    "Harry Potter" : {"autor": "J.K. Roeling", "disponivel": verdadeiro},
+)
+
+continuar = verdadeiro
+
+enquanto continuar:
+    imprime("==== Sistema de Biblioteca ====")
+    imprime("1 - Pesquisar livro")
+    imprime("2 - Emprestar livro")
+    imprime("3 - Devolver livro")
+    imprime("4 - Mostrar todos os livros")
+    imprime("5 - Sair")
+    Entrad("Escolha uma opção:", opcao)
+
+    se opcao = 1:
+        Entrada("Digite o nome do livro:", nomelivro)
+
+        se nome EM livros:
+            livro = livros[nomelivro]
+            imprime("Autor: " + livro["autor"])
+
+            se livro["disponivel"]:
+                imprime("Status: Disponivel")
+            
+            senao:
+                imprime("Status: Emprestado")
+            
+            senao:
+                imprime("Livro não encontrado")
+
+    se opcao = 2:
+        Entrada("Digite o nome do livro para emprestar:", nomelivroEmprestado)
+        
+        se nomelivroEmprestado EM livros:
+            se livro[nome]["disponivel"]
+                livros[nome]["disponivel"] = falso
+                
+            
+        
+
+    

@@ -1,0 +1,44 @@
+alunos = ()
+continuar = verdadeiro
+
+enquanto continuar:
+    Entrada("Digite o nome do aluno",nome)
+    Entrada("Quantas notas quer inserir {nome} ?", quantidade)
+    notas = []
+    contador = 0
+ 
+    enquanto contador < quantidade:
+        Entrada("Digite a nota {contador +1}:", nota)
+        adiciona(notas,nota)
+        contador = contador + 1
+
+alunos[nome] = notas
+
+Entrada("Deseja inserir outro aluno ? (S/N):", resposta)
+ 
+se reposta = "N" ou resposta = "n":
+    continuar = Falso
+
+imprime("Médias dos alunos:")
+nomes = lista_de_chaves(alunos)
+contador = 0
+
+enquanto contador < tamanho(nomes):
+    nomeAtual = nomes[contador]
+    notas = alunos[nomeAtual]
+
+    soma = 0
+    contador = 0 
+    enquanto contador < tamanho(notas):
+        soma = soma + notas[contador]
+        contador = contador + 1
+
+
+media = soma / tamanho(notas)
+imprime("{nomeAtual} -> média = {media}")
+contador = contador + 1 
+
+
+
+
+

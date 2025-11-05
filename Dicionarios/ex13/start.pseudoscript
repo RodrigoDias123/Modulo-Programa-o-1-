@@ -1,0 +1,43 @@
+financas = (
+    receitas:[],
+    despesas:[]
+)
+
+receita1 =(descrição: "Salário", valor: 2000.0)
+receita2 =(descrição: "Freelance", valor: 500.0)
+adiciona(financas[receitas],receita1)
+adiciona(financas[receitas],receita2)
+
+despesa1 = (descrição:"Aluguel",valor: 800.0)
+despesa2 = (descrição:"Supermercado",valor: 150.0)
+adiciona(financas[despesas],despesa1)
+adiciona(financas[despesas],despesa2)
+
+saldo = 0.0
+contador = 0
+
+enquanto contador < tamanho(financas[receitas]):
+    saldo = saldo + financas[despesas] [contador].valor
+    contador = contador + 1
+
+contador = 0
+
+enquanto contador < tamanho(financas[despesas]):
+    saldo = saldo + financas[despesas][contador].valor
+    contador = contador + 1
+
+imprime("=== Receitas ==")
+contador = 0 
+enquanto contador < tamanho(financas[receitas]):
+    receitaArmazenada = financas[receitas][contador]
+    imprime("{receitaArmazenada.descricao} -> {receitaArmazenada.valor}")
+    contador = contador + 1
+
+imprime("=== Despesas ==")
+contador = 0 
+enquanto contador < tamanho(financas[despesas]):
+    despesaArmazenada = financas[despesas][contador]
+    imprime("{despesaArmazenada.descricao} -> {despesaArmazenada.valor}")
+    contador = contador + 1
+
+imprime("Saldo atual: {saldo}")

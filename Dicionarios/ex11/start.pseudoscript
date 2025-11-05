@@ -1,0 +1,50 @@
+projetos = ()       
+continuar = verdadeiro
+
+enquanto continuar:
+    imprime("Menu de Gestão de Projetos:")
+    imprime("1 - Adicionar novo projeto")
+    imprime("2 - Listar projetos")
+    imprime("3 - Sair")
+    Entrada("Escolha uma opção:", opcao)
+
+    se opcao = "1":
+        tarefas = [] 
+        Entrada("Nome do projeto:", nomeProjeto)
+        Entrada("Descrição do projeto:", descricaoProjeto)
+        Entrada("Deseja adicionar tarefas agora? (S/N):", resposta)
+
+        se resposta = "S" ou resposta = "s":
+            tarefaContinuar = verdadeiro
+            enquanto tarefaContinuar:
+                Entrada("Digite a tarefa:", tarefa)
+                adiciona(tarefas, tarefa)
+                Entrada("Adicionar outra tarefa? (S/N):", respTarefa)
+                se respTarefa = "N" ou respTarefa = "n":
+                    tarefaContinuar = falso
+                   
+    senao se opcao = "2":
+        chaves = lista_de_chaves(projetos)
+        se tamanho(chaves) = 0:
+            imprime("Nenhum projeto cadastrado")
+        senao:
+            contador = 0
+            enquanto contador < tamanho(chaves):
+                nome = chaves[contador]
+                imprime("Projeto: " + nome)
+                imprime("Descrição: { projetos[nome].descricao}")
+                imprime("Tarefas:")
+                tarefas = projetos[nome].tarefas
+                indice = 0
+                enquanto indice < tamanho(tarefas):
+                    imprime("- {tarefas[indice]}")
+                    indice = indice + 1
+
+            imprime("----------")
+            contador = contador + 1
+        
+    senao se opcao = "3":
+        continuar = falso
+
+    senao:
+        imprime("Opção inválida")

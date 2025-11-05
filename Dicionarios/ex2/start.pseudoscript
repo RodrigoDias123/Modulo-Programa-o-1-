@@ -1,0 +1,23 @@
+Entrada("Digite uma frase:", texto)
+frequencia = ()       
+pos = 0
+
+enquanto pos < tamanho(texto):
+    caractere = texto[pos]
+
+    se (caractere >= "A" e caractere <= "Z") ou (caractere >= "a" e caractere <= "z"):
+        se caractere EM frequencia:
+            frequencia[caractere] = frequencia[caractere] + 1
+        senao:
+            frequencia[caractere] = 1
+
+    pos = pos + 1
+
+
+chaves = lista_de_chaves(frequencia)  
+indice = 0
+
+enquanto indice < tamanho(chaves):
+    letra = chaves[indice]
+    imprime("{letra} -> {frequencia[letra]}")
+    indice = indice + 1

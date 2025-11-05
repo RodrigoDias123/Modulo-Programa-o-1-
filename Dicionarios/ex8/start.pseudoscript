@@ -1,0 +1,20 @@
+Entrada("Digite o ano atual:", anoAtual)
+idades = ()  
+continuar = verdadeiro
+
+enquanto continuar:
+    Entrada("Digite o nome da pessoa:", nome)
+    Entrada("Digite o ano de nascimento da pessoa:", anoNascimento)
+    idades[nome] = anoAtual - anoNascimento
+    imprime("Idade de {nome} : {idades[nome]} anos")
+
+    Entrada("Deseja inserir outra pessoa? (S/N):", resposta)
+    se resposta = "S" ou resposta = "s":
+        continuar ()
+
+    senao resposta = "N" ou resposta = "n":
+        continuar = falso
+
+imprime("Resumo das idades:")
+cada pessoa EM idades:
+    imprime( "{pessoa} -> {idades[pessoa]}")

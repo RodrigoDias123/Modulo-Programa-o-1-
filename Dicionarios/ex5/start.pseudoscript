@@ -1,0 +1,14 @@
+tradutor = (
+    "olá": "hello",
+    "mundo": "world",
+    "casa": "house",
+    "gato": "cat",
+    "cão": "dog"
+)
+
+Entrada("Digite uma palavra para traduzir:", palavra)
+
+se palavra EM tradutor:
+    imprime("A tradução de {palavra} é: {tradutor[palavra]}")
+senao:
+    imprime("Palavra não encontrada no dicionário.")

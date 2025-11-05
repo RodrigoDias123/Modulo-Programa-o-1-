@@ -1,0 +1,42 @@
+reservas = (
+    voos: [],   
+    hoteis: [],  
+    carros: []   
+)
+
+voo1 = (destino: "Paris", data: "2025-11-10")
+voo2 = (destino: "Londres", data: "2025-12-05")
+adiciona(reservas[voos], voo1)
+adiciona(reservas[voos], voo2)
+
+hotel1 = (nome: "Hotel Parisien", cidade: "Paris", checkin: "2025-11-10", checkout: "2025-11-15")
+hotel2 = (nome: "London Inn", cidade: "Londres", checkin: "2025-12-05", checkout: "2025-12-10")
+adiciona(reservas[hoteis], hotel1)
+adiciona(reservas[hoteis], hotel2)
+
+carro1 = (locadora: "RentParis", cidade: "Paris", inicio: "2025-11-10", fim: "2025-11-15")
+carro2 = (locadora: "LondonCars", cidade: "Londres", inicio: "2025-12-05", fim: "2025-12-10")
+adiciona(reservas[carros], carro1)
+adiciona(reservas[carros], carro2)
+
+
+imprime("=== Reservas de Voos ===")
+contador = 0
+enquanto contador < tamanho(reservas[voos]):
+    voo = reservas[voos][contador]
+    imprime("Destino: " + voo.destino + ", Data: " + voo.data)
+    contador = contador + 1
+
+imprime("=== Reservas de Hotéis ===")
+contador = 0
+enquanto contador < tamanho(reservas[hoteis]):
+    hotel = reservas[hoteis][contador]
+    imprime("Nome: " + hotel.nome + ", Cidade: " + hotel.cidade + ", Check-in: " + hotel.checkin + ", Check-out: " + hotel.checkout)
+    contador = contador + 1
+
+imprime("=== Reservas de Carros ===")
+contador = 0
+enquanto contador < tamanho(reservas[carros]):
+    carro = reservas[carros][contador]
+    imprime("Locadora: " + carro.locadora + ", Cidade: " + carro.cidade + ", Início: " + carro.inicio + ", Fim: " + carro.fim)
+    contador = contador + 1

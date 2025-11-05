@@ -1,0 +1,31 @@
+agenda = ()
+
+enquanto verdadeiro:
+    imprime("=== Menu de Compromissos ===")
+    imprime("1 - Adicionar compromisso")
+    imprime("2 - Ver compromissos ordenados")
+    imprime("3 - Sair")
+
+    Entrada("Escolha uma opção:", opcao)
+
+    se opcao = 1:
+        Entrada("Digite o horário do compromisso:", horario)
+        Entrada("Digite a descrição do compromisso:", descricao)
+        agenda[horario] = descricao
+        imprime("Compromisso adicionado")
+
+    senao se opcao = 2:
+        imprime("Compromissos ordenados:")
+        chaves = lista_de_chaves(agenda)
+        chaves = ordenar_crescente(chaves)  
+
+        cada horario EM chaves:
+            imprime("{horario} h -> {agenda[horario]}")
+
+    senao se opcao = 3:
+        imprime("Encerrando agenda...")
+        quebra()
+
+    senao:
+        imprime("Opção inválida! Tente novamente")
+retorne

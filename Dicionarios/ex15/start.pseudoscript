@@ -1,0 +1,56 @@
+personagem = (
+    "nome" -> "",
+    "vida" -> 100,
+    "forca" -> 10,
+    "ouro" -> 0
+)
+
+entrada("Introduz o nome do teu personagem: ", personagem["nome"])
+imprime("Personagem criado com sucesso!")
+
+mundo = (
+    "vila" -> ("descricao" -> "Uma vila tranquila com casas e uma taberna.", "evento" -> "mercador"),
+    "floresta" -> ("descricao" -> "Uma floresta com pequenos monstros.", "evento" -> "monstro"),
+    "montanha" -> ("descricao" -> "Montanhas com tesouros escondidos.", "evento" -> "tesouro")
+)
+
+funcao processarEvento(personagem, evento):
+    se evento == "mercador":
+        imprime("Encontraste um mercador e ganhaste 10 de ouro.")
+        personagem["ouro"] = personagem["ouro"] + 10
+
+    senao se evento == "monstro":
+        imprime("Apareceu um monstro! Perdes 20 de vida.")
+        personagem["vida"] = personagem["vida"] - 20
+
+    senao se evento == "tesouro":
+        imprime("Encontraste um tesouro! Ganhaste 50 de ouro.")
+        personagem["ouro"] = personagem["ouro"] + 50
+
+    retorne personagem
+
+enquanto verdadeiro:
+    imprime("Locais disponíveis:")
+    cada (local, info) EM mundo:
+        imprime("- {local}: {info["descricao"]}")
+
+    entrada("Escolhe um local para explorar (ou 'sair' para terminar): ", escolha)
+
+    se escolha == "sair":
+        imprime("A sair do jogo...")
+        quebra()
+
+    se escolha NAO EM mundo:
+        imprime("Local inválido! Tenta novamente.")
+        continua()
+
+    evento = mundo[escolha]["evento"]
+    personagem = processarEvento(personagem, evento)
+
+    imprime("Estado atual:")
+    cada (chave, valor) EM personagem:
+        imprime("{chave}: {valor}")
+
+    se personagem["vida"] <= 0:
+        imprime("Morreste! Fim do jogo.")
+        quebra()
