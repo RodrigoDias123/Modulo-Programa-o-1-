@@ -1,0 +1,32 @@
+
+Entrada("Insira o numero",numero)
+
+funcao primo(numero):
+    se numero <= 1:
+        retorna falso
+    se numero == 2:
+        retorna verdadeiro
+    se numero % 2 == 0:
+        retorna falso
+
+    divisor = 3
+    enquanto divisor <= raizquadrada(numero):
+        se numero % divisor == 0:
+            retorna falso
+        divisor = divisor + 2
+    retorne verdadeiro
+
+    p = 1
+    encontrado = falso
+
+    enquanto 2^p - 1 <= numero:
+        se 2^p - 1 == numero:
+            encontrado = verdadeiro
+            interrompe
+        p = p + 1
+
+    se encontrado e primo(p) e primo(numero):
+        imprime("{numero} é um primo de Mersenne")
+    senao:
+        imprime("{numero} é um primo de Mersenne.")
+

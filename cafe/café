@@ -1,0 +1,33 @@
+ Para ligar carregar no botão 
+ Quando carregar no botão vai aparecer uma luz vermelha a piscar, espere até que mude para a luz verde significa que a maquina está quente
+
+Para tirar café: 
+
+1 - verificar se o deposito  têm água se não tiver encher 
+2 - colocar chavena no copo da maquina 
+3- colocar capsula de café 
+4- escolher qual tipo de medida prefere "curto" ou "longo"
+5- carregar no botão para tirar café 
+6- tirar café do copo da maquina
+7- limpar capsula de café
+8- carregar no botão para desligar a maquina  
+
+
+
+
+
+
+in Para ligar carregar no botão out 
+ in Quando carregar no botão vai aparecer uma luz vermelha a piscar, espere até que mude para a luz verde significa que a maquina está quente out 
+
+in Para tirar café: out 
+1 -in verificar se o deposito  têm água se não tiver encher Out 
+2 - in colocar chavena no copo da maquina out 
+3- in colocar capsula de café out  
+4- in escolher qual tipo de medida prefere "curto" ou "longo" out 
+5- in carregar no botão para tirar café out 
+6- in tirar café do copo da maquina out
+7- in limpar capsula de café out
+8- in carregar no botão para desligar a maquina out
+
+

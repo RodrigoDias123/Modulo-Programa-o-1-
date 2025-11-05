@@ -1,0 +1,39 @@
+
+funcao recebeInput():
+    entrada("Digite um valor numerico", valor)
+    se valor NAO "numero":
+        imprime("ERRO: o valor não é numerico")
+    retorne valor
+
+funcao criaListaValores(maximo):
+    resultado = []
+    apontador = 2
+    enquanto apontador < maximo:
+        resultado.adicionar(apontador)
+        apontador=apontador+1
+    
+    retorne resultado
+
+funcao oInputforPrimo(numero):
+    valorPrimo = true
+    apontador = 2
+    enquanto apontador < numero:
+        se apontador % numero == 0:
+            valorPrimo=false
+            quebra()
+        apontador=apontador+1
+
+    
+    retorne valorPrimo
+
+inputDoUser = recebeInput()
+
+se oInputforPrimo(inputDoUser):
+    imprime("o numero {inputDoUser} é primo")
+senao:
+    imprime("o numero {inputDoUser} não é primo")
+
+
+
+
+

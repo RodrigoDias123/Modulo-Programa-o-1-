@@ -1,0 +1,15 @@
+Entrada("Insira lado A",a)
+Entrada("Insira lado B",b)
+Entrada("Insira lado C",c)
+
+se (a + b <= c) OU (a + c <= b) OU (b + c <= a):
+    imprime ("Não forma um triângulo")
+
+senao (a == b) E (b == c):
+    imprime ("Triangulo Equilátero")
+
+senao (a == b) OU (a == c) OU (b == c):
+    imprime ("Triângulo Isósceles") 
+
+senao:
+    imprime ("Triângulo Escaleno")

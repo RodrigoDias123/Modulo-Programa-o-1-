@@ -1,0 +1,9 @@
+Entrada("Insira o preço:",valor)
+
+desconto = valor * 0.1
+
+se valor < 100:
+    imprime ("{valor}")
+
+senao:
+    imprime ("{desconto}")

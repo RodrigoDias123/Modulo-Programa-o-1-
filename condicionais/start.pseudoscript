@@ -1,0 +1,23 @@
+Entrada("Insera o ano",ano)
+
+se ano < 2:
+    imprima(não é um numero primo) 
+
+se ano == 2:
+    imprima( é um numero primo)
+
+se ano % 2 == 0:
+    imprima(não é um numero primo) 
+
+limite = inteiro(raizquadrada(ano)) + 1
+
+se (3, limite, 2):
+    imprima( é um numero primo)
+
+senao ano % i == 0:
+    imprima(não é um numero primo)  
+
+
+
+    
+

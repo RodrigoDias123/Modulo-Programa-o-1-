@@ -1,0 +1,5 @@
+Entrada("Digite o ano: ", ano)
+se (ano /400 == 0) OU (ano /4 == 0 ano /100 != 0):
+    imprime ("é um ano Bissexto")
+senao:
+imprime ("não é um ano Bissexto")

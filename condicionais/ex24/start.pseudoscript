@@ -1,0 +1,15 @@
+    entrada("Introduza o ano", ano)
+    ano = inteiro(ano)
+    ano_texto = texto(ano)
+    num_digitos = comprimento(ano_texto)
+    soma = 0
+
+    cada digito EM ano_texto:
+        digito = inteiro(digito)
+        soma = soma + (digito ^ num_digitos)
+
+    se soma == ano:
+        imprime("{ano} é um número de Armstrong.")
+    senao:
+        imprime("{ano} não é um número de Armstrong.")
+

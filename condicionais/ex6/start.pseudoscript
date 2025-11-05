@@ -1,0 +1,6 @@
+Entrada("Insira o número: ", numero)
+
+se numero % 5 == 0:
+    imprime("é um multiplo 5")
+senao:
+    imprime("não é um múltiplo de 5")

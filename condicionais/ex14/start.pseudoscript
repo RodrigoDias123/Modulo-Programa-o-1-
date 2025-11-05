@@ -1,0 +1,15 @@
+Entrada("Insira o numero",numero)
+
+soma = 0
+
+Funcao divisor em intervalo (1, numero)
+    se (numero % divisor == 0)
+    soma = soma + divisor
+    retorne
+
+se soma == numero:
+    Escreva("{numero} é um numero perfeito")
+
+senao:
+    Escreva("{numero} não é um numero perfeito")
+     

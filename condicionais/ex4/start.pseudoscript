@@ -1,0 +1,7 @@
+Entrada("Digite o primeiro número: ", numero1)
+Entrada("Digite o primeiro número: ", numero2)
+
+se numero1 > numero2:
+    imprime({numero1})
+senao numero1 < numero2:
+    imprime({numero2})

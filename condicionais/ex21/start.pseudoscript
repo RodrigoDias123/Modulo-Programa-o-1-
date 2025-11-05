@@ -1,0 +1,22 @@
+Entrada ("Insira o número positivo",numero)
+
+    se numero < 1:
+        imprime("Número inválido! Deve ser positivo.")
+        retorna
+
+    n = 1
+    triangular = falso
+
+    enquanto (n * (n + 1)) / 2 <= numero:
+        se (n * (n + 1)) / 2 == numero:
+            triangular = verdadeiro
+            interrompe
+        n = n + 1
+
+    se triangular:
+        imprime("{numero} é um número triangular")
+    senao:
+        imprime("{numero} não é um número triangular.")
+
+
+

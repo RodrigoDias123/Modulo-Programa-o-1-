@@ -1,0 +1,6 @@
+Entrada("Insira a distância percorrida",distancia)
+
+custokm = 1.5
+
+se custototal = distancia * custokm:
+    imprime ("O custo total da viagem é {custototal}")

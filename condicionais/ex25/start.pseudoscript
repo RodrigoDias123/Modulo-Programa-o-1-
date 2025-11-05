@@ -1,0 +1,8 @@
+Entrada("Insira o numero",numero)
+
+ se numero >= 0:
+     resultado = raizquadrada(numero)
+    imprime("A raiz quadrada de "{numero}" é "{raiz})
+    
+ senao:
+    imprime("Número negativo! Não é possível calcular a raiz quadrada")

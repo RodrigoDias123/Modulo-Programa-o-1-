@@ -1,0 +1,13 @@
+Entrada("Insira o seu peso",peso)
+Entrada("Insere sua altura",altura)
+
+imc = peso / (altura * altura)
+
+se imc < 18.5:
+    imprime ("Abaixo do peso")
+
+senao imc >= 18.5 e imc < 25:
+    imprime ("Peso normal")
+
+senao imc >= 25 e imc < 30:
+    imprime ("Acima do peso")

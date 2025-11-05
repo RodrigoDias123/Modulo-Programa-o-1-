@@ -1,0 +1,15 @@
+Entrada("Insira uma palavra",palavra)
+
+se palavra = palavraaocontrario:
+
+    imprime(" A palavra é um palíndromo")
+
+senao:
+    imprime("A palavra não é um palíndromo")
+
+
+
+
+
+
+

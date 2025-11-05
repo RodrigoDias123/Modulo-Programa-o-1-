@@ -1,0 +1,13 @@
+
+    Entrada("Digite um número inteiro: ", numero)
+
+    fatorial = 1
+    contador = 1
+
+    se numero < 0:
+        imprime("O fatorial não está definido para números negativos.")
+    senao:
+        enquanto contador <= numero:
+            fatorial = fatorial * contador
+            contador = contador + 1
+            imprime("O fatorial de {numero} é {fatorial}")

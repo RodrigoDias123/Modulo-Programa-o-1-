@@ -1,0 +1,8 @@
+Entrada("Digite o seu número: ", numero)
+se numero >= 1:
+    imprime("positivo")
+senao numero <1:
+    imprime("negativo")
+senao numero 0:
+    imprime("Zero")
+

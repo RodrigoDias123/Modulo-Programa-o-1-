@@ -1,0 +1,21 @@
+Entrada("Insera o número",numero)
+
+funcao potencia (numero):
+
+    se numero <= 0:
+        retorne FALSO
+    
+    enquanto numero % 2 == 0:
+        numero = numero / 2
+
+    se numero == 1:
+        retorne VERDADE
+    
+    senao:
+        retorne FALSO
+    
+
+se ponencia(numero):
+    imprime(numero +("é uma potência 2"))
+senao:
+    imprime(numero + ("não é uma potência de 2"))

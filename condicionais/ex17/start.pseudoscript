@@ -1,0 +1,10 @@
+Entrada("Insera a sua idade",idade)
+
+se 0 <= idade <= 12:
+    imprime("Criança")
+
+senao 13 <= idade <= 17:
+    imprime("Adolescente")
+
+senao 18 <= idade <=59:
+    imprime ("Idoso")

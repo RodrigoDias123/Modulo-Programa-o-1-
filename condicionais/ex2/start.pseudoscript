@@ -1,0 +1,5 @@
+Entrada("Digite o seu número: ", numero)
+se numero /2 == 0:
+    imprime("Par")
+senao: 
+    imprime("Impar")

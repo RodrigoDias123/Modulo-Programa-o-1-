@@ -1,0 +1,7 @@
+Entrada("Insira o numero de dias",dias)
+Entrada("Insira o número de quilometros"km)
+
+custo_dias = dias * 50
+custo_quilometros = km * 0.20
+Custototal = custo_dias + custo_quilometros
+imprime("O valor do aluguer fica em {custototal}€")

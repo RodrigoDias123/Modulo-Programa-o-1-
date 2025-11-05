@@ -1,0 +1,32 @@
+    entrada("Insira o lado A", ladoA)
+    entrada("Insira o lado B", ladoB)
+    entrada("Insira o lado C", ladoC)
+
+
+    se (ladoA + ladoB > ladoC) e (ladoA + ladoC > ladoB) e (ladoB + ladoC > ladoA):
+
+        se ladoA > ladoB:
+            troca = ladoA
+            ladoA = ladoB
+            ladoB = troca
+        se ladoB > ladoC:
+            troca = ladoB
+            ladoB = ladoC
+            ladoC = troca
+        se ladoA > ladoB:
+            troca = ladoA
+            ladoA = ladoB
+            ladoB = troca
+
+        aT = ladoA * ladoA
+        bT = ladoB * ladoB
+        cT = ladoC * ladoC
+
+        se cT == aT + bT:
+            imprime("O triângulo é retângulo.")
+        senao se cT > aT + bT:
+            imprime("O triângulo é obtusângulo.")
+        senao:
+            imprime("O triângulo é acutângulo.")
+    senao:
+        imprime("Os lados fornecidos não formam um triângulo válido.")

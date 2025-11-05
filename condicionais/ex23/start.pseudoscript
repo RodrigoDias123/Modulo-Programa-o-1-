@@ -1,0 +1,23 @@
+Entrada("Insira o numero",numero)
+
+lista=[]
+ i = 0
+enquanto [i < numero]:
+    se (i == 0): 
+        lista.adicionar(0)
+        i =i + 1
+    senao (i == 1):
+        lista.adicionar(1)
+        i =i + 1
+
+    senao:
+        resultado = lista[i-1] + lista[i-2]
+        lista.adicionar(resultado)
+         i = i + 1
+
+se resultado == numero
+    imprime("É um número Fibonati")
+senao:
+    imprime("Não é um número Fibonati")
+
+

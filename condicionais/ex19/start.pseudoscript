@@ -1,0 +1,14 @@
+Entrada("Insira o valor do seu salário bruto",salario)
+
+funcao calcular_desconto_inss(salario):
+
+    se salario <= 1100:
+        desconto = 0.11
+    senao:
+        desconto = 0.275
+
+desconto = salario * desconto
+retorne desconto
+
+se desconto = calcular_desconto_inss(salario):
+    imprime("Para um salário de {salario}€, o desconto de INSS fica a {desconto}€")

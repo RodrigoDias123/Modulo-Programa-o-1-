@@ -1,0 +1,36 @@
+
+    Entrada("Digite um número: ", numero)
+
+funcao primo(numero):
+    se numero <= 1:
+        retorna falso
+    se numero == 2:
+        retorna verdadeiro
+    se numero % 2 == 0:
+        retorna falso
+
+    divisor = 3
+    enquanto divisor <= raizquadrada(numero):
+        se numero % divisor == 0:
+            retorna falso
+        divisor = divisor + 2
+    retorna verdadeiro
+
+    se numero <= 2:
+        imprime("Não é um número de Fermat.")
+        retorna
+
+    n = 0
+    encontrado = falso
+
+    enquanto 2^(2^n) + 1 <= numero:
+        se 2^(2^n) + 1 == numero:
+            encontrado = verdadeiro
+            interrompe
+        n = n + 1
+
+    se encontrado e primo(numero):
+        imprime("{numero} é um número primo de Fermat")
+    senao:
+        imprime("{numero} não é um número primo de Fermat.")
+

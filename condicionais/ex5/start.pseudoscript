@@ -1,0 +1,10 @@
+Entrada("Digite a primeira nota: ", nota1)
+Entrada("Digite a primeira nota: ", nota2)
+Entrada("Digite a primeira nota: ", nota3)
+
+media = (nota1 + nota2 + nota3) / 3
+
+se media >= 7:
+    imprime ("aprovado")
+senao media < 7:
+    imprime ("Reprovado")

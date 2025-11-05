@@ -1,0 +1,10 @@
+Entrada("Insira o caractere",caractere)
+
+se caractere NAO é uma letra:
+imprime ("Não é uma vogal ou consoante")
+
+senao caractere é 'a' ou 'e' ou 'i' ou 'o' ou 'u' ou 'A' ou 'E' ou 'I' ou 'O' ou 'U':
+imprime ("Vogal")   
+
+senao:
+imprime ("Consoante")   

@@ -1,0 +1,7 @@
+Entrada("Insera a sua idade",idade)
+
+se idade <16:
+    imprime ("Não pode votar")
+
+senao idade >= 16:
+    imprime ("Pode votar")
