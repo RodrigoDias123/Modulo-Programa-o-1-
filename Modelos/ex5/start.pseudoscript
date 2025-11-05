@@ -1,0 +1,58 @@
+modelo EditorTexto:
+    contrutor():
+        EditorTexto.conteudo = ""
+        EditorTexto.nomeArquivo = ""
+
+    funcao criar():
+        entrada("Digite o nome do arquivo que deseja criar: ",EditorTexto.nomeArquivo)
+        EditorTexto.conteudo = ""
+        imprime("Arquivo {EditorTexto.nomeArquivo} criado com sucesso!")
+
+    funcao editar():
+        se EditorTexto.nomeArquivo == "":
+            imprime("Nenhum arquivo Aberto! Primeiro crie ou abra um arquivo")
+        retorne
+
+        enquanto verdadeiro:
+            imprime("Conteudo atual do arquivo : {EditorTexto.contedo}")
+            imprime("Digite uma linha para adicionar (ou "SAIR" para terminar):")
+            entrada(">", linha)
+
+            se linha == "SAIR" OU "sair": 
+                quebra()
+            
+            EditorTexto.conteudo = EditorTexto.conteudo + linha 
+    
+    funcao salvar()
+     se EditorTexto.nomeArquivo == "":
+            imprime("Nenhum arquivo para salvar.")
+            retorne
+
+        imprime("Arquivo {EditorTexto.nomeArquivo} salvo com sucesso!")
+        imprime("Conteúdo final: {EditorTexto.conteudo}")
+
+editor = EditorTexto()
+
+enquanto verdadeiro:
+    imprime("--- Editor de Texto Simples ---")
+    imprime("1 - Criar novo arquivo")
+    imprime("2 - Editar arquivo")
+    imprime("3 - Salvar arquivo")
+    imprime("4 - Sair")
+    
+    entrada("Escolha uma opção: ", opcao)
+
+    se opcao == "1":
+        editor.criar()
+    senao se opcao == "2":
+        editor.editar()
+    senao se opcao == "3":
+        editor.salvar()
+    senao se opcao == "4":
+        imprime("Saindo do editor...")
+        quebra()
+    senao:
+        imprime("Opção inválida! Tente novamente.")
+    
+    
+

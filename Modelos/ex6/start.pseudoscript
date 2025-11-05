@@ -1,0 +1,44 @@
+modelo CalculadoraBMI:
+    contrutor():
+        CalculadoraBMI.peso = 0
+        CalculadoraBMI.altura = 0
+        CalculadoraBMI.bmi = 0
+
+    funcao CalcularBMI(peso,altura):
+        se altura <= 0:
+            imprime("Altura inválida!")
+            retorne 0
+
+    bmi = peso / (altura * altura)
+    retorne bmi
+
+    funcao faixaBMI(bmi):
+        se bmi < 18.5:
+            imprime("Abaixo do peso")
+        
+        senao se bmi >= 18.5 E bmi < 25:
+            imprime("Peso normal")
+        
+        senao se bmi >= 25 E bmi < 30:
+            imprime("Acima do Peso")
+        
+        senao:
+            imprime("Obesidade")
+            
+
+entrada("Digite o seu peso (em Kg)", peso)
+entrada("Digite a sua altura (em metros):", altura)
+
+calc = CalculadoraBMI()
+bmi = calc.CalcularBMI(peso,altura)
+faixa = calc.faixaBMI(bmi)
+
+imprime("=== Resultado do Cálculo de BMI ===")
+imprime("Peso: {peso} Kg")
+imprime("Altura: {altura} m")
+imprime("Seu BMI é: {bmi}")
+imprime("Classificação: {faixa}")
+
+
+
+        

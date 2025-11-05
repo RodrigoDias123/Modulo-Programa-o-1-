@@ -1,0 +1,95 @@
+modelo Tarefa:
+    construtor(texto):
+        Tarefa.texto = texto
+        Tarefa.concluida = falso
+
+    funcao marcarConcluida():
+        Tarefa.concluida = verdadeiro
+
+    funcao mostrar():
+        se Tarefa.concluida:
+            imprime("[✔] {Tarefa.texto}")
+        senao:
+            imprime("[ ] {Tarefa.texto}")
+
+
+modelo ListaDeTarefas:
+    construtor():
+        ListaDeTarefas.tarefas = []
+
+        funcao adicionar(texto):
+            nova = Tarefa(texto)
+            ListaDeTarefas.tarefas.adicionar(nova)
+            imprime("Tarefa adicionada: {texto}")
+
+        funcao concluir(indice):
+             se indice >= 0 E indice < tamanho(ListaDeTarefas.tarefas):
+                 ListaDeTarefas.tarefas[indice].marcarConcluida()
+                imprime("Tarefa marcada como concluída!")
+            senao:
+                imprime(" Índice inválido!")
+
+        funcao listarPendentes():
+            imprime("Tarefas pendentes:")
+            temPendentes = falso
+            cada contador EM intervalo(0, tamanho(ListaDeTarefas.tarefas) - 1):
+                tarefa = ListaDeTarefas.tarefas[contador]
+            se tarefa.concluida == falso:
+                imprime("{contador} - {tarefa.texto}")
+                temPendentes = verdadeiro
+
+            se temPendentes = falso :
+            imprime("Nenhuma tarefa pendente!")
+
+        funcao listarTodas():
+        imprime("Todas as tarefas:")
+        se tamanho(ListaDeTarefas.tarefas) == 0:
+            imprime("Nenhuma tarefa adicionada ainda.")
+
+        cada contador EM intervalo(0, tamanho(ListaDeTarefas.tarefas) - 1):
+            tarefa = ListaDeTarefas.tarefas[contador]
+            imprime("{contador} - {tarefa.mostrar()}")
+
+
+minhaLista = ListaDeTarefas()
+
+enquanto verdadeiro:
+    imprime("==== MENU ====")
+    imprime("1 - Adicionar tarefa")
+    imprime("2 - Concluir tarefa")
+    imprime("3 - Listar pendentes")
+    imprime("4 - Listar todas")
+    imprime("5 - Sair")
+
+    entrada("Escolha uma opção: ", opcao)
+
+    se opcao == "1":
+        entrada("Digite a descrição da tarefa: ", texto)
+        minhaLista.adicionar(texto)
+
+    senao se opcao == "2":
+        entrada("Digite o índice da tarefa a concluir: ", indice)
+        indice = inteiro(indice)
+        minhaLista.concluir(indice)
+
+    senao se opcao == "3":
+        minhaLista.listarPendentes()
+
+    senao se opcao == "4":
+        minhaLista.listarTodas()
+
+    senao se opcao == "5":
+        imprime("Programa encerrado!")
+        quebra()
+
+    senao:
+        imprime("Opção inválida! Tente novamente.")
+
+
+
+
+
+
+    
+
+    

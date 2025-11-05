@@ -1,0 +1,64 @@
+modelo SistemaReservas:
+    construtor():
+        SistemaReservas.reservas = []
+
+    funcao mostrarReservas():
+        se tamanho(SistemaReservas.reservas) == 0:
+            imprime("Nenhuma reserva realizada ainda.")
+        senao:
+            imprime("=== Reservas Atuais ===")
+            cada reserva em SistemaReservas.reservas:
+                imprime("- Tipo: {reserva['tipo']}, Nome: {reserva['nome']}, Data/Hora: {reserva['data']}")
+
+    funcao verificarDisponibilidade(data):
+        cada reserva EM SistemaReservas.reservas:
+            se reserva['data'] == data:
+                retorne falso
+        retorne verdadeiro
+
+    funcao agendar():
+        imprime("Escolhe o tipo de reserva:")
+        imprime("1 - Compromisso")
+        imprime("2 - Quarto de Hotel")
+        entrada("Opção: ", opcao)
+
+        se opcao == 1:
+            tipo = "Compromisso"
+        senao se opcao == 2:
+            tipo = "Quarto de Hotel"
+        senao:
+            imprime("Opção inválida!")
+            retorne
+
+        entrada("Nome do cliente: ", nome)
+        entrada("Data e hora (ex: 2025-11-01 10:00): ", data)
+
+        se NAO SistemaReservas.verificarDisponibilidade(data):
+            imprime("Data e hora já reservadas. Escolha outro horário.")
+            retorne
+
+        reserva = ("tipo" -> tipo, "nome" -> nome, "data" -> data)
+        SistemaReservas.reservas.adicionar(reserva)
+        imprime("Reserva de {tipo} para {nome} em {data} realizada com sucesso!")
+
+    funcao menu():
+        enquanto verdadeiro:
+            imprime("=== Sistema de Reservas ===")
+            imprime("1 - Mostrar reservas")
+            imprime("2 - Agendar reserva")
+            imprime("3 - Sair")
+            entrada("Escolha uma opção: ", opcao)
+
+            se opcao == 1:
+                SistemaReservas.mostrarReservas()
+            senao se opcao == 2:
+                SistemaReservas.agendar()
+            senao se opcao == 3:
+                imprime("Saindo do sistema...")
+                quebra()
+            senao:
+                imprime("Opção inválida!")
+
+
+sistema = SistemaReservas()
+sistema.menu()

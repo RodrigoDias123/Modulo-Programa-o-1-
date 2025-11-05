@@ -1,0 +1,28 @@
+modelo ConverterTemperatura:
+    construtor():
+
+    funcao celsiusParaFahrenheitt(temperatura):
+        retorne (temperatura * 9 / 5) + 32
+    
+    funcao fahrenheitParacelsius(tenperatura):
+        retorne (temperatura - 32) * 5 / 9
+
+Entrada("Insere a temperatura", temperatura)
+imprime("Escolhe a Unidade de temperatura que deseja converter")
+imprime("1 - Celsius")
+imprime("2 - Fahrenheit")
+Entrada("Escreva a opção", opcao)
+
+converter = ConverterTemperatura(temperatura)
+
+se opcao == "1":
+    resultado = ConverterTemperatura.fahrenheitParacelsius(temperatura)
+            
+senao se opcao == "2":
+    resultado = ConverterTemperatura.celsiusParaFahrenheitt(temperatura)
+      
+senao:
+    imprime("Opção invalida")
+
+imprime("{resultado}")
+

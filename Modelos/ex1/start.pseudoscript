@@ -1,0 +1,42 @@
+modelo Calculadora:
+    construtor(numero1, numero2):
+        Calculadora.numero1 = numero1
+        Calculadora.numero2 = numero2
+
+    funcao soma():
+        retorne Calculadora.numero1 + Calculadora.numero2
+
+    funcao subtracao():
+        retorne Calculadora.numero1 - Calculadora.numero2
+
+    funcao multiplicacao():
+        retorne Calculadora.numero1 * Calculadora.numero2
+
+    funcao divisao():
+        se Calculadora.numero2 <> 0 então
+            retorne Calculadora.numero1 / Calculadora.numero2
+        senao
+            retorne "Erro: divisão por zero"
+   
+
+
+Entrada ("Digite o primeiro número: ", n1)
+Entrada("Digite o segundo número: ", n2)
+Entrada("Digite a operação (+, -, *, /): ", op)
+
+
+calc = Calculadora(n1, n2)
+
+se op = "+":
+    resultado = calc.soma()
+senao se op == "-":
+    resultado = calc.subtracao()
+senao se op == "*":
+    resultado = calc.multiplicacao()
+senao se op == "/":
+    resultado = calc.divisao()
+senao:
+    resultado = "Operação inválida"
+
+imprime("Resultado: {resultado}")
+  

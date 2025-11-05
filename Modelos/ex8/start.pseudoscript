@@ -1,0 +1,35 @@
+modelo JogoQuiz:
+    construtor():
+        JogoQuiz.perguntas = [
+            ("Qual é a capital de Portugal?", ["Lisboa", "Porto", "Coimbra", "Faro"], "Lisboa"),
+            ("Quanto é 5 * 3?", ["8", "15", "10", "20"], "15"),
+            ("Quem escreveu 'Os Lusíadas'?", ["Fernando Pessoa", "Camões", "Eça de Queirós", "Saramago"], "Camões"),
+            ("Qual é o maior planeta do sistema solar?", ["Terra", "Marte", "Júpiter", "Saturno"], "Júpiter")
+        ]
+        JogoQuiz.pontuacao = 0
+
+    funcao jogar():
+        imprime("=== Bem-vindo ao Jogo de Quiz! ===")
+
+        cada (pergunta, opcoes, respostaCorreta) EM JogoQuiz.perguntas:
+            imprime("Pergunta: {pergunta}")
+            
+            indice = 1
+            cada opcao EM opcoes:
+                imprime("{indice} - {opcao}")
+                indice = indice + 1
+
+            entrada("Escolhe a opção correta (1-4): ", escolha)
+            respostaEscolhida = opcoes[escolha - 1]
+
+            se respostaEscolhida == respostaCorreta:
+                imprime("Correto!")
+                JogoQuiz.pontuacao = JogoQuiz.pontuacao + 1
+            senao:
+                imprime("Errado! A resposta certa era: {respostaCorreta}")
+
+        imprime("=== Fim do Quiz ===")
+        imprime("Pontuação final: {JogoQuiz.pontuacao}/{tamanho(JogoQuiz.perguntas)}")
+
+quiz = JogoQuiz()
+quiz.jogar()

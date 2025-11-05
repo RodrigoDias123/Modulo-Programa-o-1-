@@ -1,0 +1,30 @@
+modelo jogoadivinha:
+    contrutor():
+        jogoadivinha.numeroSecreto = aleatorio(1, 100)
+        jogoadivinha.tentativas = 0
+
+    funcao jogar():
+        enquanto verdadeiro:
+            Entrada("Adivinha o número (1 a 100):", palpite)
+            jogoadivinha.tentativas = jogoadivinha.tentativas + 1
+
+            se palpite = jogoadivinha.numeroSecreto:
+                imprime("Acertaste em {jogoadivinha.tentativas} tentativas!")
+                quebra()
+
+            senao de palpite < jogoadivinha.numeroSecreto:
+                imprime("Muito Baixo! Tenta novamente")    
+
+            senao:
+                imprime("Muito Alto! Tente novamente")
+        retorne
+
+    retorne
+
+retorne
+
+jogo = JogoAdivinha()
+jogo.jogar() 
+  
+
+

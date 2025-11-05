@@ -1,0 +1,37 @@
+modelo ConversorMoeda:
+    construtor():
+        ConversorMoeda.taxas =(
+
+            "Euro" -> 1.0,
+            "USD" -> 1.10,
+            "GBP" -> 0.85,
+            "BRL" -> 5.60,
+            "JPY" -> 160.00        
+         )
+    
+    funcao converter(valor,moedaOrigem,moedaDestino):
+        se moedaOrigem NAO EM ConversorMoeda.taxas:
+            imprime("Moeda de origem inválida")
+            retorne null
+
+        se moedaDestino NAO EM ConversorMoeda.taxas:
+            imprime("Moeda de destino inválida")
+            retorne null
+
+        valorEmEuros = valor / ConversorMoeda.taxas[moedaOrigem]
+        valorConvertido = valorEmEuros * ConversorMoeda.taxas[moedaDestino]
+
+
+imprime("=== Conversor de moedas ===")
+imprime("Moedas disponiveis: EUR,USD,GPB,BRL,JPY")
+entrada("Digite a moeda de origem:", origem)
+entrada("Digite a moeda de destino: ", destino)
+entrada("Digite o valor a converter", valor)
+
+conversor = ConversorMoeda()
+resultado = ConversorMoeda.converter(valor,origem,destino)
+
+se resultado != null:
+    imprime("{valor} {origem} = {resultado} {destino}")
+
+

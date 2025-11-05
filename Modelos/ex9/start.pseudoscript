@@ -1,0 +1,61 @@
+modelo Inventario:
+    construtor():
+        Inventario.itens = []
+
+    funcao adicionarItem(nome, quantidade):
+        item = ("nome" -> nome, "quantidade" -> quantidade)
+        Inventario.itens.adicionar(item)
+        imprime("Item {nome} adicionado com sucesso!")
+
+
+    funcao removerItem(nome):
+        encontrado = falso
+        cada item EM Inventario.itens:
+            se item["nome"] == nome:
+                Inventario.itens.remover(item)
+                imprime("Item {nome} removido com sucesso!")
+                encontrado = verdadeiro
+                quebra()
+        se NAO encontrado:
+            imprime("Item {nome} não encontrado no inventário.")
+
+
+    funcao listarItens():
+        se tamanho(Inventario.itens) == 0:
+            imprime("O inventário está vazio.")
+        senao:
+            imprime("=== Lista de Itens no Inventário ===")
+            cada item EM Inventario.itens:
+                imprime("- {item['nome']} (Quantidade: {item['quantidade']})")
+
+
+    funcao menu():
+        enquanto verdadeiro:
+            imprime("==== Sistema de Gestão de Inventário ====")
+            imprime("1 - Adicionar Item")
+            imprime("2 - Remover Item")
+            imprime("3 - Listar Itens")
+            imprime("4 - Sair")
+            entrada("Escolhe uma opção: ", opcao)
+
+            se opcao == 1:
+                entrada("Nome do item: ", nome)
+                entrada("Quantidade: ", quantidade)
+                Inventario.adicionarItem(nome, quantidade)
+
+            senao se opcao == 2:
+                entrada("Nome do item a remover: ", nome)
+                Inventario.removerItem(nome)
+
+            senao se opcao == 3:
+                Inventario.listarItens()
+
+            senao se opcao == 4:
+                imprime("Saindo do sistema...")
+                quebra()
+
+            senao:
+                imprime("Opção inválida! Tenta novamente")
+
+sistema = Inventario()
+sistema.menu()
