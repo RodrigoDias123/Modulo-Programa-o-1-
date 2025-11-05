@@ -1,0 +1,17 @@
+array = [23, 12, 41, 11, 55]
+n = tamanho(array)
+
+enquanto verdadeiro: 
+    trocou = falso
+    contador = 0
+    enquanto contador < n - 1:
+        se array[contador] > array[contador + 1]: 
+            array[contador], array[contador + 1] = array[contador + 1], array[contador]
+            trocou = verdadeiro
+    contador = contador + 1
+
+ se trocou = falso: 
+      quebra()
+    
+
+imprime("Array ordenado em ordem crescente: {array}")

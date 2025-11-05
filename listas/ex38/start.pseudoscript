@@ -1,0 +1,9 @@
+string1 = "Olá, "
+string2 = "tudo bem?"
+resultado = ""
+
+resultado = string1 + string2
+
+imprime("String 1: {string1}")
+imprime("String 2: {string2}")
+imprime("Concatenada: {resultado}")

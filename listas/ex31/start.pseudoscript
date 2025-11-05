@@ -1,0 +1,17 @@
+array = [23, 12, 41, 11, 55]
+valorProcurado = 41
+encontrado = falso
+posicao = -1
+contador = 0
+
+enquanto contador < tamanho(array): 
+    se array[contador] = valorProcurado: 
+        encontrado = verdadeiro
+        posicao = contador
+        quebra()    
+contador = contador + 1
+
+se encontrado = verdadeiro:
+    imprime("Valor encontrado na posição: {posicao}" )
+senao: 
+    imprime("Valor não encontrado no array.")

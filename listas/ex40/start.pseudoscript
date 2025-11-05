@@ -1,0 +1,21 @@
+texto = "Hoje é um dia quente"
+palavras = []       
+palavraAtual = ""   
+pos = 0
+
+enquanto pos < tamanho(texto):
+    caractere = texto[pos]
+    
+    se caractere = " ":
+        se tamanho(palavraAtual) > 0:
+            adiciona(palavras, palavraAtual)
+            palavraAtual = ""
+    senao:
+        palavraAtual = palavraAtual + caractere
+    
+    pos = pos + 1
+
+se tamanho(palavraAtual) > 0:
+    adiciona(palavras, palavraAtual)
+
+imprime("Array de palavras: {palavras}")

@@ -1,0 +1,19 @@
+array =[1, 3, 5, 7, 11, 13]
+valorProcurado = 7
+
+funcao busca_binaria(array, valorProcurado):
+    esquerda = 0
+    direita = tamanho(array) - 1
+
+    enquanto esquerda <= direita :
+        meio = inteiro((esquerda + direita ) / 2)
+        se array[meio] == valorProcurado:
+            retorne meio
+
+        senao array[meio] < valorProcurado:
+            esquerda = meio + 1
+        senao:
+             direita = meio - 1 
+
+resultado = busca_binaria(array, valorProcurado)
+imprime("Índice encontrado: {resultado}")

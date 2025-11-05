@@ -1,0 +1,8 @@
+array = [5, 12, 3, 9, 21, 7]
+
+ maior = array[0]
+
+   se contador de 1 até (tamanho(array) - 1):
+        array[contador] > maior:
+        maior = array[contador]
+        imprime("O maior valor do array é {maior}")

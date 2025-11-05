@@ -1,0 +1,16 @@
+texto = "priogramacao"
+inicio = 0
+fim = tamanho(texto) - 1
+palindromo = verdadeiro
+
+enquanto inicio < fim:
+    se texto[inicio] != texto[fim]:
+        palindromo = falso
+        quebra()
+ inicio = inicio + 1
+ fim = fim - 1
+
+se palindromo = verdadeiro:
+    imprime("A string é um palíndromo.")
+senao:
+    imprime("A string não é um palíndromo.")

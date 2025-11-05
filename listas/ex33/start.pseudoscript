@@ -1,0 +1,16 @@
+array = [1, 2, 3, 2, 1]  
+fim = tamanho(array) - 1
+palindromo = verdadeiro
+inicio = 0
+
+enquanto inicio < fim:
+    se array[inicio] != array[fim]:
+        palindromo = falso
+        quebra()     
+ inicio = inicio + 1
+ fim = fim - 1
+
+se palindromo = verdadeiro:
+    imprime("O array é um palíndromo.")
+senao:
+    imprime("O array não é um palíndromo.")

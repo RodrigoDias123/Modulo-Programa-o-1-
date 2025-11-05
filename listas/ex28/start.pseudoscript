@@ -1,0 +1,22 @@
+matriz1 = [[1,2,3], [4,5,6], [7,8,9]]
+matriz2 = [[10,11,12], [13,14,15], [16,17,18]]
+matrizSoma = [[0,0,0], [0,0,0], [0,0,0]]
+
+linha = 0
+enquanto linha < 3
+    coluna = 0
+    enquanto coluna < 3 
+        matrizSoma[linha][coluna] = matriz1[linha][coluna] + matriz2[linha][coluna]
+        coluna = coluna + 1
+
+    linha = linha + 1
+
+
+imprime("Matriz soma:")
+linha = 0
+enquanto linha < 3 
+    coluna = 0
+    enquanto coluna < 3 
+        imprime(matrizSoma[linha][coluna])
+        coluna = coluna + 1
+    linha = linha + 1

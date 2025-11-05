@@ -1,0 +1,18 @@
+matriz = [[0,0,0], [0,0,0], [0,0,0]]
+
+linha = 0
+
+enquanto linha < 3 :
+    coluna = 0 
+
+    enquanto coluna < 3:
+        Entrada("Insira o valor para a posição ({linha} + {coluna}):", valor)
+        matriz[linha][coluna] <- valor
+        coluna = coluna + 1
+
+linha = linha + 1 
+
+
+
+
+

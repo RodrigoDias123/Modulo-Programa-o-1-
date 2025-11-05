@@ -1,0 +1,13 @@
+texto = "Exemplo de texto"
+contador = 0
+pos = 0
+vogais = ["a", "e", "i", "o", "u", "A", "E", "I", "O", "U"]
+
+enquanto pos < tamanho(texto):
+    caractere = texto[pos]
+    se caractere estiver EM vogais:
+        contador = contador + 1
+    pos = pos + 1
+
+imprime("Número de vogais:")
+imprime(contador)

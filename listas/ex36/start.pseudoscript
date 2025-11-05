@@ -1,0 +1,12 @@
+texto = "programacao"
+inverter = ""
+pos = tamanho(texto) - 1  
+
+enquanto pos >= 0:
+    inverter = inverter + texto[pos]
+    pos = pos - 1
+
+imprime("String original:")
+imprime(texto)
+imprime("String invertida:")
+imprime(inverter)

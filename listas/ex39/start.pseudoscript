@@ -1,0 +1,18 @@
+texto = "Gato"
+letraAntiga = "o"
+letraNova = "a"
+resultado = ""
+pos = 0
+
+enquanto pos < tamanho(texto):
+    caractere = texto[pos]
+    
+    se caractere = letraAntiga:
+        resultado = resultado + letraNova
+    senao:
+        resultado = resultado + caractere
+    
+    pos = pos + 1
+
+imprime("Texto original: {texto}")
+imprime("Texto modificado: {resultado}")

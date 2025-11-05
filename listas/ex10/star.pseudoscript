@@ -1,0 +1,4 @@
+imprime("Seja Bem vindo ao programa")
+Entrada("Insira um numero",numero)
+minhaLista =[]
+minhaLista.adicionar(numero)

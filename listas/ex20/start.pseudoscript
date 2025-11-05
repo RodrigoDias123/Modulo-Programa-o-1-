@@ -1,0 +1,11 @@
+array = [10, 20, 30, 40, 50]
+
+soma = 0
+enquanto contador de 0 até (tamanho(array) - 1):
+    soma = soma + array[i]
+
+quantidade = tamanho(array)
+
+media = soma / quantidade
+
+imprime("A média é {media}")

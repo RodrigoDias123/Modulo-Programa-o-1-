@@ -1,0 +1,13 @@
+array=[1,2,3] 
+
+tamanho = 3
+Posicao = -1
+posicao_final = (tamanho * -1)
+
+resultado =[]
+
+enquanto [posicao >= posicao_final]:
+    resultado.adicionar(array[posicao])
+    posicao = posicao_final -1
+
+imprime(resultado)

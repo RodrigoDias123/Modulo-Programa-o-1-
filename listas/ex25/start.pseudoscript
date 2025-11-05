@@ -1,0 +1,20 @@
+array = [2, 5, 8, 12, 20]
+contador = 0
+
+funcao esta_ordenado_crescente(array):
+    se tamanho(array) <= 1:
+        retorne verdadeiro
+
+ contador = 0
+
+    enquanto contador < tamanho(array) - 1:
+        se array[contador] > array[contador + 1]:
+            retorne falso       
+ 
+ contador = contador + 1
+   
+ 
+se esta_ordenado_crescente(array):
+    imprime("O array está ordenado em ordem crescente.")
+senao:
+    imprime("O array não está ordenado.")

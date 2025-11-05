@@ -1,0 +1,6 @@
+array =[1,2,3,4,5]
+
+se 3 EM lista:
+    imprime("O número 3 está na lista.")
+senao:
+    imprime("O número 3 não está na lista.")

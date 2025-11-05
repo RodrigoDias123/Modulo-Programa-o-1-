@@ -1,0 +1,11 @@
+array = [1, 2, 3, 4, 5]
+n = tamanho(array)
+ultimo = array[n - 1]
+contador = n - 1
+
+enquanto contador > 0:
+    array[contador] = array[contador - 1]
+    contador = contador - 1
+
+array[0] = ultimo
+imprime(array)

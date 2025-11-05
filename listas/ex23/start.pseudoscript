@@ -1,0 +1,25 @@
+array =[23,12,41,11,55]
+resultado =[]
+funcao encontraMaior(array):
+   resultado = array[0] 
+   cada numero em lista:
+        se numero > resultado:
+            resultado = numero
+  retorne resultado
+
+funcao criaNovaListaMenosValorMaior(array, valorAretirar):
+    arraynova = []
+    cada elemento em array:
+        se elemento == valorAretirar:
+            continua()
+        arraynova,adicionar(elemento)
+    retorne arraynova
+
+
+enquanto tamanho(array) > 0: 
+        menor = encontraMaior(array)
+        resultado.adiciona(maior)
+        original = criaNovaListaMenosValorMaior(array, maior)
+
+
+    imprime(resultado)

@@ -1,0 +1,22 @@
+array = [1, 3, 5, 7, 9, 11, 13]  
+inicio = 0
+fim = tamanho(array) - 1
+encontrado = falso
+posicao = -1
+
+enquanto inicio <= fim e encontrado = falso:
+    meio = (inicio + fim) // 2  
+
+    se array[meio] = valorProcurado:
+        encontrado = verdadeiro
+        posicao = meio
+    senao se array[meio] < valorProcurado:
+        inicio = meio + 1
+    senao: 
+        fim = meio - 1
+
+se encontrado = verdadeiro:
+    imprime("Valor encontrado na posição:")
+    imprime(posicao)
+senao:
+    imprime("Valor não encontrado no array.")
